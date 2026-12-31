@@ -345,8 +345,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <script>
 (function(){
-  var DATA_DATE = "29 Desember 2026";
-  var DATA_POS = "29 Dec 2026";var POS={"x-te05": "07 Dec 2026", "x-gramasi": "20 Nov 2026", "x-bjdpl": "28 Dec 2026", "x-kinerja": "28 Dec 2026", "x-cilem": "27 Nov 2026", "x-turo": "28 Nov 2026", "x-akselerat": "28 Nov 2026", "x-bjdpl-bpn": "28 Dec 2026", "x-semua": "27 Nov 2026", "x-gadai": "07 Dec 2026", "x-omzet": "01 Dec 2026", "x-gerak53": "11 Dec 2026", "x-deposito": "28 Dec 2026", "x-sobat-emas": "28 Dec 2026", "kpi-user": "29 Dec 2026", "osl-user": "29 Dec 2026", "npl-user": "29 Dec 2026", "x-bjdpl-kary": "28 Dec 2026", "x-race": "29 Dec 2026"};function posOf(d){return ind(POS[d.id]||DATA_POS)}window.posOf=posOf;
+  var DATA_DATE = "30 Desember 2026";
+  var DATA_POS = "30 Dec 2026";var POS={"x-te05": "07 Dec 2026", "x-gramasi": "20 Nov 2026", "x-bjdpl": "30 Dec 2026", "x-kinerja": "30 Dec 2026", "x-cilem": "27 Nov 2026", "x-turo": "28 Nov 2026", "x-akselerat": "28 Nov 2026", "x-bjdpl-bpn": "30 Dec 2026", "x-semua": "27 Nov 2026", "x-gadai": "07 Dec 2026", "x-omzet": "01 Dec 2026", "x-gerak53": "11 Dec 2026", "x-deposito": "30 Dec 2026", "x-sobat-emas": "30 Dec 2026", "kpi-user": "30 Dec 2026", "osl-user": "30 Dec 2026", "npl-user": "30 Dec 2026", "x-bjdpl-kary": "28 Dec 2026", "x-race": "30 Dec 2026"};function posOf(d){return ind(POS[d.id]||DATA_POS)}window.posOf=posOf;
   function ind(t){return String(t).replace(/^0/,"").replace("May","Mei").replace("Aug","Agu").replace("Oct","Okt").replace("Dec","Des")}
   function dt(t){return Date.parse(String(t)+" UTC")}
   function lag(d){return Math.round((dt(DATA_POS)-dt(POS[d.id]||DATA_POS))/864e5)}
@@ -360,7 +360,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
    DASH.forEach(function(d){if(ICO[d.id])d.icon=ICO[d.id];d.tone="sea";CAT.forEach(function(c){if(c[2].indexOf(d.id)>-1){d.tone=c[1];d.cat=c[0]}})})})();
   var VIEWS = ["beranda", "update", "dashboard", "info"];
   /* Waktu database terakhir dimasukkan ke tiap laporan (WITA). Ubah di sini setiap ada update. */
-  var UPD = {"x-cetak": ["2026-12-30", "09.21"], "x-te05": ["2026-12-08", "11.10"], "x-kinerja": ["2026-12-29", "08.16"], "kpi-user": ["2026-12-30", "09.21"], "osl-user": ["2026-12-30", "08.19"], "npl-user": ["2026-12-30", "08.19"], "x-turo": ["2026-11-29", "13.06"], "x-bjdpl": ["2026-12-29", "08.16"], "x-bjdpl-bpn": ["2026-12-29", "08.16"], "x-akselerat": ["2026-11-29", "13.41"], "x-gramasi": ["2026-11-20", "11.44"], "x-cilem": ["2026-11-28", "21.05"], "x-semua": ["2026-11-29", "08.50"], "x-gadai": ["2026-12-08", "11.20"], "x-omzet": ["2026-12-02", "18.35"], "x-program": ["2026-11-27", "13.49"], "x-gerak53": ["2026-12-12", "08.45"], "x-deposito": ["2026-12-29", "08.16"], "x-sobat-emas": ["2026-12-29", "08.16"], "x-bjdpl-kary": ["2026-12-28", "09.16"], "x-race": ["2026-12-30", "09.21"]};
+  var UPD = {"x-cetak": ["2026-12-31", "09.20"], "x-te05": ["2026-12-08", "11.10"], "x-kinerja": ["2026-12-31", "09.20"], "kpi-user": ["2026-12-31", "09.20"], "osl-user": ["2026-12-31", "09.20"], "npl-user": ["2026-12-31", "09.20"], "x-turo": ["2026-11-29", "13.06"], "x-bjdpl": ["2026-12-31", "09.20"], "x-bjdpl-bpn": ["2026-12-31", "09.20"], "x-akselerat": ["2026-11-29", "13.41"], "x-gramasi": ["2026-11-20", "11.44"], "x-cilem": ["2026-11-28", "21.05"], "x-semua": ["2026-11-29", "08.50"], "x-gadai": ["2026-12-08", "11.20"], "x-omzet": ["2026-12-02", "18.35"], "x-program": ["2026-11-27", "13.49"], "x-gerak53": ["2026-12-12", "08.45"], "x-deposito": ["2026-12-31", "09.20"], "x-sobat-emas": ["2026-12-31", "09.20"], "x-bjdpl-kary": ["2026-12-28", "09.16"], "x-race": ["2026-12-31", "09.20"]};
   var BLN = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
   var HAS_ADMIN = false;
   var mode = "user";
